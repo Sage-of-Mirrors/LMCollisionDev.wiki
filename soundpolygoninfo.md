@@ -1,6 +1,6 @@
 **soundpolygoninfo** contains information about each collision triangle's sound properties. There are two fields in this jmp file: sound material and a field labeled "sound echo switch."
 
-These fields are stored in a 4-bit-wide bitfield contained within a 32-bit integer. Each triangle has a corresponding integer in the file, accessed through the triangle's index in the [[.mp file]]. The following bitmasks and right-shift values allow access to the individual values of the fields.
+These fields are stored in an 8-bit-wide bitfield contained within a 32-bit integer. Each triangle has a corresponding integer in the file, accessed through the triangle's index in the [[.mp file]]. The following bitmasks and right-shift values allow access to the individual values of the fields.
 
 |       Field        |    Bitmask    | Right-Shift |
 | ------------------ | ------------- | ----------- |
